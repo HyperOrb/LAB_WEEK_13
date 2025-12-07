@@ -1,7 +1,6 @@
 Answer these questions based on the tutorial:
 
-1. Why is MVVM important? Which files represent Model, which files represent
-View, and which files represent ViewModel?
+1. Why is MVVM important? Which files represent Model, which files represent View, and which files represent ViewModel?
 
 Pola arsitektur MVVM (Model-View-ViewModel) sangat penting untuk menjaga prinsip Separation of Concerns. Dengan memisahkan logika bisnis dari antarmuka pengguna (UI), kode menjadi lebih modular, mudah diuji (testable), dan gampang dirawat (maintainable) tanpa merusak bagian lain saat ada perubahan fitur.
 
@@ -17,8 +16,7 @@ ViewModel: Bertindak sebagai penghubung cerdas yang menyimpan dan memproses data
 
 File: MovieViewModel.kt
 
-2. In Part 1, you implemented Data Binding, why is this more efficient than using
-the normal method?
+2. In Part 1, you implemented Data Binding, why is this more efficient than using the normal method?
 
 Data Binding jauh lebih efisien karena mengubah cara kita berinteraksi dengan UI menjadi lebih deklaratif.
 
@@ -46,8 +44,7 @@ Decoupling: ViewModel tidak perlu tahu kompleksitas asal data, cukup minta ke Re
 
 Offline Support: Pola ini memungkinkan aplikasi tetap berjalan lancar saat tidak ada internet dengan menyajikan data yang tersimpan di database lokal, sambil melakukan sinkronisasi di latar belakang.
 
-5. In part 3, you implemented the Worker Manager, is there another way to refresh
-your database with the latest data other than using Worker?
+5. In part 3, you implemented the Worker Manager, is there another way to refresh your database with the latest data other than using Worker?
 
 Ya, WorkManager bukan satu-satunya cara, meskipun ia yang paling optimal untuk guaranteed background work. Opsi lainnya meliputi:
 
